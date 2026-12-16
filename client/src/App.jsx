@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./App.css";
 
-const API = "/api";
+const API = import.meta.env.VITE_API_URL || "/api";
 
 const FEMALE_VOICE_HINTS =
   /female|woman|zira|samantha|aria|jenny|sonia|hazel|eva|kendra|joanna|tessa|victoria|moira|fiona|serena|susan|sara|kate|amy|emma|olivia|ava/i;
