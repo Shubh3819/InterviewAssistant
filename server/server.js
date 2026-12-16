@@ -2,12 +2,23 @@ import "dotenv/config";
 import express from "express";
 import Groq from "groq-sdk";
 import { randomUUID } from "node:crypto";
+import cors from "cors";
 
 const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Temporary in-memory storage for interview sessions
 const sessions = new Map();
+
+// Allow requests from the local frontend
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173"
+  ],
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
 // Middleware to read JSON request bodies
 app.use(express.json());
