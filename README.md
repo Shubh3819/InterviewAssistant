@@ -1,6 +1,6 @@
 # InterviewAssistant — AI-Powered Voice Technical Interviewer
 
-**Live Demo:** https://interview-assistant-1nzt.vercel.app/
+**Live Demo:** https://interview-assistant-1nzt.vercel.app/<br>
 **Demo Video made by a User:**https://drive.google.com/file/d/1zK4uOnS1t2cO5LEwG78wOdjcmMNYR18y/view?usp=sharing
 ---
 
